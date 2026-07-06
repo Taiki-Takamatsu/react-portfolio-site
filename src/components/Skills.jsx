@@ -37,11 +37,8 @@ export const Skills = () => {
     return count * 10;
   };
 
-  // const sortedLanguageList = () => (
-  //   state.languageList.sort((firstLang, nextLang) => nextLang.count - firstLang.count)
-  // )
 
-  const [sortedLanguageList, fetchRequestState, converseCountToPercentage] = useSkills();
+  const [sortedLanguageList, fetchRequestState, convertCountToPercentage] = useSkills();
 
   return (
     <div id="skills">
